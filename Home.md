@@ -1,3 +1,4 @@
 Welcome to the BYAR-Chobby wiki!
 
-[Launching Multiple Chobbies](./LaunchingMultipleChobbies)
+# Contents
+[Launching Multiple Chobbies](./Launching-Multiple-Chobbies)
